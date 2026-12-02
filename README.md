@@ -1,5 +1,5 @@
 **Credit Risk & Customer Segmentation Analysis | Power BI**
-
+![Credit Risk Dashboard](./Dashboard_image.png)
 **Project Overview**
 
 An interactive Power BI dashboard designed to analyse customer credit profiles, financial indicators and credit-score distribution.
