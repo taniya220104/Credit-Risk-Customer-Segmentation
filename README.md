@@ -1,91 +1,90 @@
-**Credit Risk & Customer Segmentation Analysis | Power BI**
-**Project Overview**
+# Credit Risk & Customer Segmentation Analysis | Power BI
 
-An interactive Power BI dashboard designed to analyse customer credit profiles, financial indicators and credit-score distribution.
+## 📊 Dashboard Preview
 
-The project explores customer segmentation, credit mix, occupation-wise credit profiles and loan distribution to support data-driven financial analysis.
+![Credit Risk Dashboard](./Dashboard_image.png)
 
-**Dashboard Preview**
+## 📌 Project Overview
 
-<img width="1155" height="683" alt="Screenshot 2026-11-19 202247" src="https://github.com/user-attachments/assets/a35960c6-29c6-436d-afa9-95075c8ec757" />
+An interactive Power BI dashboard designed to analyse customer credit profiles, financial indicators, and credit-score distribution.
 
-**Business Objectives**
+The project explores customer segmentation, credit mix, occupation-wise credit profiles, and loan distribution to support data-driven financial analysis.
 
-Analyse the distribution of Good, Poor and Standard credit scores.
+## 🎯 Business Objectives
 
-Understand the relationship between credit mix and credit-score categories.
+- Analyse the distribution of Good, Poor, and Standard credit scores.
+- Understand the relationship between credit mix and credit-score categories.
+- Compare credit-score distribution across occupations.
+- Examine customer distribution based on the number of loans.
+- Monitor important financial indicators such as income, outstanding debt, and credit utilization.
 
-Compare credit-score distribution across occupations.
+## 📈 Key Performance Indicators (KPIs)
 
-Examine customer distribution based on the number of loans.
+| KPI | Value |
+|---|---:|
+| Total Customers | 12,500 |
+| Average Annual Income | ₹50,505.12 |
+| Average Outstanding Debt | ₹1,426.22 |
+| Average Credit Utilization | 32.35 |
 
-Monitor important financial indicators such as income, outstanding debt and credit utilization.
+## 🔍 Key Insights
 
-**Key Performance Indicators**
+**1. Credit Score Distribution**
 
-KPI Value
+- Standard customers represent 51.88%.
+- Poor customers represent 28.82%.
+- Good customers represent 19.30%.
 
-Total Customers = 12,500
+**2. Credit Mix Analysis**
 
-Average Annual Income = ₹50,505.12
+The dashboard compares credit-score composition across Good, Standard, and Bad credit-mix categories.
 
-Average Outstanding Debt = ₹1,426.22
+**3. Occupation Analysis**
 
-Average Credit Utilization = 32.35
+A matrix visual enables comparison of credit-score categories across different occupations.
 
-**Key Insights**
+**4. Loan Analysis**
 
-Credit Score Distribution: Standard customers represent 51.88%, Poor customers 28.82%, and Good customers 19.30% of the displayed customer distribution.
+The dashboard examines customer distribution based on the number of loans.
 
-Credit Mix Analysis: The dashboard compares credit-score composition across Good, Standard and Bad credit-mix categories.
+*Note: These are descriptive findings from the dashboard and do not establish causal relationships.*
 
-Occupation Analysis: A matrix visual enables comparison of credit-score categories across occupations.
+## 🛠️ Tools & Technologies
 
-Loan Analysis: The dashboard examines customer distribution by number of loans.
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+- Data Cleaning and Transformation
+- Business Intelligence
 
-These are descriptive findings from the dashboard and do not establish causal relationships.
+## 📊 Visualizations Used
 
-**Tools & Technologies**
+- KPI Cards
+- Donut Chart
+- 100% Stacked Bar Chart
+- Matrix with Conditional Formatting
+- Column Chart
 
-Microsoft Power BI
+## 💡 Skills Demonstrated
 
-Power Query
+- Data Preparation and Transformation
+- DAX Measure Creation
+- Customer Segmentation
+- Financial Data Analysis
+- Dashboard Design
+- Data Visualization
 
-DAX
+## 📝 Conclusion
 
-Data Visualization
+This project demonstrates how Power BI can be used to transform customer financial data into an interactive dashboard. It highlights credit-score patterns, customer segments, credit mix, and financial indicators through meaningful visualizations.
 
-Data Cleaning and Transformation
+The dashboard provides a consolidated view of customer credit profiles and supports descriptive analysis of credit-related patterns.
 
-Business Intelligence
+---
 
-**Visualizations Used**
-
-KPI Cards
-
-Donut Chart
-
-100% Stacked Bar Chart
-
-Matrix with Conditional Formatting
-
-Column Chart
-
-**Skills Demonstrated**
-
-Data preparation and transformation
-
-DAX measure creation
-
-Customer segmentation
-
-Financial data analysis
-
-Dashboard design
-
-**Conclusion**
-
-This project demonstrates how Power BI can transform customer financial data into meaningful visual insights. It provides an overview of credit-score distribution, credit mix, occupation-wise segmentation and loan distribution.
+**Created by Taniya Tiwari**  
+Aspiring Data Analyst | B.Sc. Physics Graduate
 
 
 
