@@ -84,7 +84,6 @@ The dashboard provides a consolidated view of customer credit profiles and suppo
 ---
 
 **Created by Taniya Tiwari**  
-Aspiring Data Analyst | B.Sc. Physics Graduate
-
+Aspiring Data Analyst 
 
 
